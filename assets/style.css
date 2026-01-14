@@ -1,0 +1,255 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Readex+Pro:wght@160..700&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Open Sans', sans-serif;
+}
+
+.container {
+    width: 1140px;
+    margin: 0 auto;
+}
+
+.color-primary {
+    color: #005FAC;
+}
+
+/* Hero Section */
+.hero {
+    height: 1000px;
+    background: url('../assets/img/banner/banner3.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.content-right {
+    width: 50%;
+    float: right;
+    text-align: right;
+    padding-top: 200px;
+}
+
+.hero h1 {
+    font-size: 65px;
+    font-weight: 700;
+    color: white;    
+}
+
+.hero p {
+    font-size: 16px;
+    color: white;
+    margin: 20px 0 40px 0;
+    line-height: 26px;
+}
+
+.hero button {
+    font-size: 20px;
+    padding: 20px 25px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    background-color: white;
+    color: #005FAC;
+    font-weight: 600;
+}
+
+/* About Section */
+.about {
+    padding: 130px 0px;
+    display: flex;
+    align-items: center;
+    gap: 85px;
+}
+
+.about-image img {
+    width: 570px;
+    height: 740px;
+    object-fit: contain;
+}
+
+.about-content h1 {
+    font-size: 40px;
+    font-weight: 700;
+    margin-bottom: 24px;
+    width: 80%;
+}
+
+.about-content p {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 26px;
+    margin-bottom: 16px;
+}
+
+.about-content .about-points {
+    display: inline-block;
+    margin-bottom: 8px;
+
+}
+
+.about-points i {
+    color: #16D887;
+    margin-right: 10px;
+}
+
+/* Plans Section */
+.plans {
+    padding-bottom: 130px;
+}
+
+.plans h1 {
+    text-align: center;
+    font-size: 40px;
+    font-weight: 700;
+    margin-bottom: 50px;
+}
+
+.plan-items {
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+}
+
+.plan-item img {
+    height: 92px;
+    width: 92px;
+    margin-bottom: 24px;
+}
+
+.plan-item h1 {
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+.plan-item p {
+    font-size: 25px;
+    font-weight: 500;
+}
+
+/* CTA Section */
+.cta {
+    padding-bottom: 130px;
+    
+}
+
+.cta .cta-box {
+    padding: 60px 620px 60px 65px;
+    background: url("../assets/img/gradient1.png"),
+                url("../assets/img/watch.png");
+    background-repeat: no-repeat, no-repeat;
+    background-size: cover, cover;
+    background-position: center, center;
+    border-radius: 8px;
+}
+
+.cta-content h1 {
+    font-size: 40px;
+    font-weight: 700;
+    margin-bottom: 24px;
+    color: white;
+}
+
+.cta-content button {
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    color: #005FAC;
+    background-color: white;
+    padding: 20px 35px;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+/* Footer Section */
+.footer {
+    padding: 130px 0;
+    background: black;
+    color: white;
+}
+
+.footer .footer-content {
+    display: flex;
+    justify-content: space-between;
+    gap: 330px;
+}
+
+.footer h1 {
+    font-size: 45px;
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+.footer p {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 28px;
+    margin-bottom: 24px;
+}
+
+.footer ul li {
+    list-style: none;
+    margin-bottom: 16px;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 26px;
+    margin-bottom: 32px;
+}
+
+.footer .social-icons i {
+    font-size: 24px;
+    background-color: white;
+    color: black;
+    height: 45px;
+    width: 45px;
+    border-radius: 100px;
+    align-items: center;
+    justify-content: center;
+    display: inline-flex;
+    margin-right: 17px;
+    cursor: pointer;
+}
+
+.footer .newsletter-form {
+    width: 600px;
+}
+
+.footer .newsletter-form h1 {
+    font-size: 25px;
+    font-weight: 600;
+    margin-bottom: 30px;
+}
+
+.newsletter-form input {
+    display: block;
+    width: 100%;
+    padding: 20px;
+    border: 1px solid white;
+    border-radius: 8px;
+    background-color: transparent;
+    font-size: 18px;
+    margin-bottom: 16px;
+}
+
+.newsletter-form input::placeholder {
+    color: white;
+}
+
+.newsletter-form input:focus {
+    outline: none;
+    color: white;
+}
+
+.newsletter-form button {
+    border: none;
+    border-radius: 8px;
+    padding: 20px 35px;
+    background-color: #005FAC;
+    color: white;
+    font-size: 20px;
+    font-weight: 600;
+    cursor: pointer;
+}
